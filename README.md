@@ -30,6 +30,7 @@ Always create a new branch as we don't make changes to main/master. In the examp
   * Create new branch
     * `git branch version6`
   * Create new content
+    * `cd src/`
     * `hugo new content content/post/2025-01-03-version6.md`
     * Markdown changes to the generated file
     * `git add content/post/2025-01-03-version6.md`
@@ -43,8 +44,8 @@ Always create a new branch as we don't make changes to main/master. In the examp
 
 Generate HTML content locally and manually verify site, post, and content presentation
 
+  * `cd src/`
   * `hugo -D -E -F --enableGitInfo --gc --logLevel "debug" --environment "production"`
-
 
 ## Known Issues
 
